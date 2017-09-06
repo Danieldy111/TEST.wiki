@@ -4,9 +4,9 @@ Welcome to the TEST wiki!
 ### 3
 
 
-	* 1
-	* 2
-	* 3
+*1
+*2
+* 3
 
 
 
